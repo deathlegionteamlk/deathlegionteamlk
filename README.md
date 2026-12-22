@@ -11,7 +11,7 @@ full-stack development team, TypeScript React projects, Next.js FastAPI notebook
 open source contributors Sri Lanka, indie dev collective, hacker collective Sri Lanka
 -->
 
-# Death Legion Team: open source developers from Sri Lanka
+
 
 <div align="center">
 
